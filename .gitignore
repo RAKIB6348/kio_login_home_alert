@@ -1,0 +1,67 @@
+# ==================== Python & Odoo ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.env
+.venv
+env/
+venv/
+ENV/
+odoo17_env/
+custom_addons/.venv
+
+# Odoo Specific
+filestore/
+sessions/
+addons/
+odoo/addons/
+*.log
+*.xml~ 
+*.bak
+*.swp
+
+# Database & Backups
+*.dump
+*.sql
+*.bak
+*.old
+
+# IDE & Editor
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Node & Web Assets
+node_modules/
+bower_components/
+*.min.css
+*.min.js
+
+# Temporary & Cache
+.cache/
+.coverage
+htmlcov/
+.tox/
+nosetests.xml

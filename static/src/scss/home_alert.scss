@@ -1,0 +1,72 @@
+.kio-home-alert {
+    width: 900px;
+    max-width: 90%;
+    margin: 20px auto 35px;
+    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+    position: relative;
+    border-radius: 12px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+    z-index: 20;
+}
+
+.kio-home-alert-danger {
+    background: #fff5f5;
+    // border-left: 6px solid #ef4444;
+}
+
+.kio-alert-icon {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    border-radius: 50%;
+    background: #fee2e2;
+    color: #dc2626;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    margin-right: 18px;
+}
+
+.kio-alert-content {
+    flex: 1;
+}
+
+.kio-alert-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #991b1b;
+}
+
+.kio-alert-message {
+    margin-top: 6px;
+    color: #7f1d1d;
+    line-height: 1.7;
+}
+
+.kio-alert-action {
+    margin-top: 12px;
+    border: none;
+    border-radius: 20px;
+    padding: 7px 16px;
+    background: #ffffff;
+    color: #991b1b;
+    font-weight: 600;
+    box-shadow: 0 3px 10px rgba(153, 27, 27, 0.15);
+    cursor: pointer;
+}
+
+.kio-alert-action:hover {
+    background: #fee2e2;
+}
+
+.kio-alert-close {
+    border: none;
+    background: transparent;
+    color: #991b1b;
+    font-size: 17px;
+    cursor: pointer;
+    padding: 4px;
+}
